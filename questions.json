@@ -1,0 +1,57 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Fill in the blank with the correct option:<br><b>Two kilometres through the thick forest ___ longer than we expected, especially after sunset.</b>",
+    "options": [
+      "take",
+      "have taken",
+      "takes",
+      "are taking"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Choose the correct option to complete the sentence:<br><b>The binoculars that belong to the wildlife researcher ___ in the storage cabinet behind the desk.</b>",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "has been"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "The scissors in the drawer was sharp and rusted.",
+      "Butter were served at breakfast.",
+      "The sailor is looking through the window and see an island.",
+      "The majority of the voters were in favour of the policy."
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Fill in the blanks using the correct options:<br><b>78% of the majority ___ satisfied with the proposal, but the final decision ___ yet to be made.</b>",
+    "options": [
+      "is; have",
+      "are; has",
+      "are; have",
+      "is; have"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Fill in the blank with the correct option:<br><b>The equipment used in geological surveys ___ extremely delicate and must be handled with care.</b>",
+    "options": [
+      "is",
+      "have been",
+      "are",
+      "were"
+    ],
+    "correct": 0
+  }
+]
